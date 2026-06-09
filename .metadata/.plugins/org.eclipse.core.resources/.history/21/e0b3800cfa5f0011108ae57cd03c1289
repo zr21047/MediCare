@@ -1,0 +1,5 @@
+package com.MediCare.cloud.config;
+
+public class SecurityConfig {
+
+}

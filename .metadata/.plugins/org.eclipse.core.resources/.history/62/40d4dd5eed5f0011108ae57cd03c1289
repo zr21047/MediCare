@@ -1,0 +1,9 @@
+package com.MediCare.cloud.Repo;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.MediCare.cloud.Pojos.User;
+
+public interface UserRepo extends JpaRepository<User, Long>{
+
+}

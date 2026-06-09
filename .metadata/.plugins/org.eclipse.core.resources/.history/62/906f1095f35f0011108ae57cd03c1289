@@ -1,0 +1,5 @@
+package com.MediCare.cloud.service;
+
+public class UserService {
+
+}

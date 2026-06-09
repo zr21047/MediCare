@@ -1,0 +1,5 @@
+package com.MediCare.cloud.Repo;
+
+public interface UserRepo {
+
+}

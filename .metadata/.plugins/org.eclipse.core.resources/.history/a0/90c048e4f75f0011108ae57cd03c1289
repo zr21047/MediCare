@@ -1,0 +1,8 @@
+package com.MediCare.cloud.config;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Jwtutil {
+
+}

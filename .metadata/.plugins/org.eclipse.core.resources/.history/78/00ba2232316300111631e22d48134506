@@ -1,0 +1,10 @@
+package com.MediCare.cloud.service;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class CaptcheService {
+	private static final String SECRET_KEY = "YOUR_SECRET_KEY";
+
+	private static final String VERIFY_URL = "https://www.google.com/recaptcha/api/siteverify";
+}

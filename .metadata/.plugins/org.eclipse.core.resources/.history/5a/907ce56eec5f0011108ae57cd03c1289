@@ -1,0 +1,5 @@
+package com.MediCare.cloud.Pojos;
+
+public class User {
+
+}

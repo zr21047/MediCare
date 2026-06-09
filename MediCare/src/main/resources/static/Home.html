@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Login</title>
+
+	<script src="https://www.google.com/recaptcha/api.js"></script>
+
+	<script>
+		function submitCaptcha() {
+
+			var token = grecaptcha.getResponse();
+
+			if (token === "") {
+				alert("Please complete captcha");
+				return;
+			}
+
+			fetch('/verifyCaptcha', {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json'
+				},
+				body: JSON.stringify({
+					token: token
+				})
+			})
+				.then(response => response.json())
+				.then(data => {
+					console.log(data);
+
+					if (data.success) {
+						alert("Captcha Verified");
+					} else {
+						alert("Captcha Failed");
+					}
+				});
+		}
+	</script>
+
+</head>
+
+<body>
+
+	<div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY">
+	</div>
+
+	<br>
+
+	<button onclick="submitCaptcha()">
+		Verify Captcha
+	</button>
+
+</body>
+
+</html>
